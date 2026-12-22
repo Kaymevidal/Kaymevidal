@@ -1,8 +1,8 @@
 <div align="center">
 
-# Kayo Meira Vidal
+# Kayo Vidal
 
-**Desenvolvedor Backend — Java &amp; Spring Boot · Python**
+**Desenvolvedor Backend — Java, Spring Boot, Python e Django**
 
 [![Disponível para contratação](https://img.shields.io/badge/DISPON%C3%8DVEL_PARA_CONTRATA%C3%87%C3%83O-success?style=for-the-badge&logo=checkmarx&logoColor=white)](mailto:kayomeiravidal@gmail.com)
 [![Remoto full-time](https://img.shields.io/badge/REMOTO_FULL--TIME-2F81F7?style=for-the-badge&logo=googlemeet&logoColor=white)](#contato)
@@ -22,10 +22,10 @@ Desenvolvedor Backend focado em **Java + Spring Boot** e **Python**, buscando a 
 posição formal como **Desenvolvedor Backend Júnior ou Estagiário**, em regime **100%
 remoto**, com disponibilidade imediata.
 
-- **Freelancer Backend (7+ meses)** — desenvolvimento e manutenção de APIs REST em
-  Java 17/21 e Spring Boot 3.x para múltiplos clientes, da modelagem de dados ao deploy.
-- **Suporte Técnico — Prefeitura Municipal (4 meses)** — atuação em ambiente de produção
-  e infraestrutura de TI de um órgão público.
+- **Freelancer (desde janeiro de 2026)** — sites para clientes locais e projetos próprios
+  de backend com Java, Spring Boot, Python e Django.
+- **Estágio de suporte técnico — Prefeitura de Itapetininga (4 meses)** —
+  atendimento a usuários internos, manutenção de computadores e suporte básico de rede.
 - **Estudante de Análise e Desenvolvimento de Sistemas** — UNINTER, cursando.
 
 O que procuro: uma equipe onde eu possa aprender com revisão de código e assumir
@@ -33,8 +33,8 @@ responsabilidade sobre o que entrego.
 
 ## Como eu trabalho
 
-As decisões abaixo estão aplicadas nos repositórios públicos deste perfil, não são
-declarações de intenção:
+As decisões abaixo vêm dos meus projetos. O OrçaFood tem repositório privado; os demais
+podem ser conferidos neste perfil:
 
 - **Separação de camadas levada a sério.** No OrçaFood, o módulo de domínio é Java puro e
   o `maven-enforcer-plugin` quebra o build se alguém adicionar qualquer dependência de
@@ -56,7 +56,6 @@ declarações de intenção:
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 
 **Dados**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -77,11 +76,11 @@ declarações de intenção:
 
 ## Projetos
 
-### [OrçaFood](https://github.com/Kaymevidal/orcamix) — compras e cotação para restaurantes
+### OrçaFood — compras e cotação para restaurantes
 
-SaaS que conecta restaurante e fornecedor: contagem de estoque dividida por funcionário,
-cálculo de necessidade de compra, rodada de cotação por link e comparação de preços até o
-pedido. Funcionários e fornecedores participam por link, sem cadastro e sem login.
+Projeto de portfólio, em desenvolvimento e com repositório privado, que conecta restaurante
+e fornecedor: contagem de estoque dividida por funcionário, cálculo de necessidade de
+compra, rodada de cotação por link e comparação de preços até o pedido. Funcionários e fornecedores participam por link, sem cadastro e sem login.
 
 Maven multi-módulo em arquitetura hexagonal, com a regra de dependência verificada no
 build. SQL explícito com `JdbcClient`, sem JPA. Isolamento entre estabelecimentos
@@ -91,6 +90,8 @@ backup antes de cada atualização e rollback automático.
 `Java 21` `Spring Boot` `PostgreSQL` `Flyway` `Thymeleaf + htmx` `Docker` `Caddy`
 
 ### [AssinaAE](https://github.com/Kaymevidal/AssinaAE) — assinatura digital de contratos
+
+Nasceu de uma necessidade da minha mãe.
 
 Profissional e cliente assinam o mesmo PDF; o cliente nunca faz login, recebe o link por
 e-mail. A assinatura é desenhada em canvas, posicionada sobre a pré-visualização real do
@@ -105,13 +106,6 @@ de pessoal por turno. Dois serviços separados: o backend em Django e um serviç
 autenticação em Spring Boot que emite JWT, validado localmente pelo backend.
 
 `Python / Django` `Java / Spring Boot` `React + TypeScript` `PostgreSQL` `Docker`
-
-### [Job Automation Pro](https://github.com/Kaymevidal/job-automation) — triagem de vagas com IA local
-
-Aplicativo desktop que coleta vagas, pontua a compatibilidade com o perfil e adapta o
-currículo usando um LLM rodando localmente via Ollama — sem enviar dados a terceiros.
-
-`Python` `PyQt6` `Ollama` `Docker`
 
 ### [Script IA Remota](https://github.com/Kaymevidal/Script-IA-Remota) — servidor de IA headless
 
